@@ -1,101 +1,101 @@
 framework,full_name,description
-,tethor/artery,"Blazing-fast native download manager (IDM alternative) written in Blood  parallel ranged downloads, resume, polished shadcn-style desktop UI"
+,ParthJadhav/Verve,"Verve is a lightweight and blazingly fast launcher for accessing and opening applications, files and documents. "
+,ondrasalek/metid,"A blazing-fast, universal metadata editor for macOS  built native, runs offline."
+,zgy520/omniview,"Lightweight (~7 MB), blazing-fast universal file viewer for PDF, EPUB, Office, images & large logs  built with     Rust & Tauri v2 | "
+,winstxnhdw/gxhash,"Python bindings for GxHash, a blazingly fast and robust non-cryptographic hashing algorithm."
+,spotflow-io/in-memory-azure-test-sdk,"Drop-in fakes of Azure .NET SDKs to make your tests runnable locally, without real infrastructure, blazing-fast and reliable."
+,AlanGehlot/Aeve,"Aeve is an autonomous, polyglot software engineering agent that achieves 90%+ SWE-bench presence. It bypasses RAG and context bloat using a blazingly fast Rust-backed Contextual Symbol Graph and WordNet to deterministically map bug reports to exact code blocks. It executes surgical edits via an asynchronous map-reduce DAG with AST verification."
+,sageajnz-create/PacBrowse,Blazingly fast native Rust web browser with built-in old-school Pac-Man and Ghost-Shield AdBlock
+,RemusZapodeanu/Searchy,"Windows Search is broken and I don't like it, so I made my own: a blazing-fast, lightweight search bar on Alt+Space or Alt+Enter for apps, files and settings. Native C++, ~462 KB. Part of RemeyTools, made by Remey"
+,toss/es-git,"A modern Git library built for Node.js with blazing-fast installation and rock-solid stability, powered by N-API."
+,vicanso/zedis,"Zedis: A blazing-fast, native Redis GUI built with Rust and GPUI."
+,jemmix/tdfa-jvm,"Blazing-fast, predictable Java regular expression engine"
+,JudeMurphy/JTerm,"A blazing-fast native macOS terminal engineered for Apple Silicon. Handwritten ARM64 assembly, GPU-accelerated Metal rendering, and intelligent scrollback deliver exceptional throughput, low latency, and minimal memory overhead"
+,321Proteus/boring-code,BoringCode is a work-in-progress tool written in C and C++ designed for collecting x86/x64 program execution traces using DynamoRIO Instrumentation and analysing them in an intuitive and blazing-fast environment
+,qingshanxua/Lumina,"Gallery-grade modern visual asset manager & blazing-fast image viewer (Electron 36 + React 19 + Three.js, Win/macOS/Linux) | "
+,fyrr-ai/fyrr,"Blazing-fast, serverless context layer for software factories and AI agents. No database. Just a bucket."
+,coltwillcox/vcrust,"A blazing-fast, synthwave-themed code editor written in Rust."
 ,Pillware/Pill," Modern, free and blazingly fast game engine"
 ,YEAHDOGS/wordsmith,"wordsmith, a cross-platform, blazing fast notes app built for ai agentic dev, made by DOGS."
-,soulvon/devin-search-mcp,"Blazing-fast real-time web search & clean webpage fetch MCP  Devin native gateway, ~1s, zero LLM tokens. Requires local Devin Desktop credentials. |  MCP Devin 1Token Devin Desktop "
-,AllenZhanga/onetext,"A blazingly fast, GPU-accelerated code & rich Markdown editor with native CRDT collaboration, built in Rust."
-,aeshakhzod/django-unchained, the new iteration of my blazingly-fast repository 
-,terbed/finmlkit,"An open-source, lightweight, and blazing-fast financial machine learning library built with Numba. Process raw trades, generate advanced bars, features, and labels for quantitative research."
-,Vitruves/SonicSV,"Blazingly fast, header-only SIMD-optimized csv parser in C. Parse gigabytes of data per second!"
-,zeayush/uid-generator-rs,"A blazing-fast Rust library generating Snowflake-style 64-bit IDs and ULIDs with custom epochs, clock-drift protection, and 4M+ IDs/sec throughput."
-,yyhclimacool/Aero,"A blazing fast, AI Native, local-first knowledge IDE."
-,Praveensenpai/jpsan,  (jpsan)  Blazing-fast lossless anime video sanitizer & audio/sub cleaner for Japanese immersion 
-,phenpessoa/br,"A blazingly fast  go library to validate and generate Brazilian documents such as CNPJ, CPF, CNH, CNS etc"
-,100mslive/100ms-docs," Blazing fast 100ms Documentation built with nextjs, preact , mdx , next-mdx-remote"
-,jjoji9600-lang/cppep,"Blazing-fast, zero-bloat native C++20 / Direct2D Windows file explorer (~1.58 MB, MIT)"
-,kayl-codes/homeassistant-comexio,Custom integration to seamlessly connect Comexio IO-Servers to Home Assistant. Features blazing-fast local push updates and a smart Web-IO lifecycle management.
-,prash-p/anything,"Blazingly fast desktop search for file names and file contents (text, PDF, Office documents). Written in Rust."
-,Subaru486desuwa/cxline,"A lightweight, blazing-fast session monitor for OpenAI Codex CLI"
-,MyMonsterVR/strider-releases,"Strider - A blazing-fast file explorer for Windows & macOS with instant folder sizes, millisecond search, dual-pane split view, tabs, previews & fast delete."
-,ThatTechedGuy/mind,Mind: my spin on Notion and Obsidian catering to my needs. Blazing fast on Rust + GPUI Kit
-,slymnguner/GKID-Kernels,"Blazing-fast GKI kernels with KernelSU / ReSukiSU + SUSFS, Baseband Guard, 300Hz, BBRv3, MGLRU & battery/performance optimizations. Works on all matching GKI devices."
-,wolfedme/printdex,"Your STL library, organized. Local-first, blazing fast, built in Rust."
-,maraisr/tctx,Blazing fast w3c Trace Contexts for any JS runtime
-,foundry-rs/starknet-foundry,Blazing fast toolkit for developing Starknet contracts.
-,EVWorth/sqlpilot,"A blazing-fast, AI-powered MySQL GUI  built with Rust & React. Think MySQL Workbench, but actually good."
-,shivanibaskar/agystatus,"Blazing-fast, width-aware native status line for Google Antigravity CLI (agy) & Claude Code"
-,voxhugh/zephyr,Blazing-fast Steam store search for Windows.
-,forge-ci/zccache,Blazing Fast cpp / rust / emscripten drop in replacement for sccache and ccache
-,321Proteus/boring-code,BoringCode is a work-in-progress tool written in C and C++ designed for collecting x86/x64 program execution traces using DynamoRIO Instrumentation and analysing them in an intuitive and blazing-fast environment
-,ozontech/file.d,"A blazing fast tool for building data pipelines: read, process and output events. Our community: https://t.me/file_d_community"
-,rahhing/Akaru,"Akaru, a blazingly fast Multi Purpose Media Center."
-,iuxt/otter,"Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed."
-,std-out/simple-data-objects,"Blazing-fast attribute-driven DTOs for PHP 8.4+  compiled hydrators, zero reflection in production, works standalone or with Laravel"
-,Praveensenpai/subsink," Minimalist, blazing-fast Japanese anime subtitle fetcher & auto-syncer for passive immersion"
-,Aditya-en/manimate,A blazingly fast math animation library
-,real-Elysia886/Todo-Tree-Next,Modern rewrite of Todo Tree  TypeScript + Rust architecture for blazing-fast TODO scanning in VS Code
-,Natxus0898/Device-Explorer,"Blazing-fast native Android ADB Device Explorer, Low-Lag Screen Mirror & DDMS Hierarchy Viewer built with Rust + Tauri v2"
-,BruceChanJianLe/laser_scan_merger,"A multithreaded laser scan merger, aims to be blazingly fast."
+,Jraucog/finderview," Blazing-fast macOS file manager with VS Code-style tree, dual-pane split view, Drop Stack dock, K disk cleaner & custom themes."
+,viames/pair,"Build blazing-fast PHP apps with coding agents. Pair 4 is stable. Try Pair 5 with Claude Code, Codex or your preferred agent."
+,ubugeeei-prod/vize,"blazing fast Vue.js toolchain. compiler, linter, type checker, formatter, lsp, story system, editors.  already 50k+ tests."
+,biodatageeks/polars-bio,Blazing-Fast Bioinformatic Operations on Python DataFrames
+,RiFiT3/RiftCode,"Blazing-fast, pure-Rust native AI coding agent desktop workbench (zero Electron, zero WebView, ~24.5 MiB idle RAM, 60fps animations). Cross-platform Linux, macOS, Windows."
+,dleonard00/tbcp,Blazing-fast file copy over macOS Thunderbolt RDMA (9+ GB/s)
+,YASHK-arch/LAZER-search-engine,"LAZER Search Engine  blazing-fast, local Rust agent search and precision-slicing engine"
+,shan-alexander/rbt,"Rust [lake] build tool. Similar to dbt with niche focus on rust-native blazing-fast Medallion SQL DAGs for filesystem / object-storage data lakes: bronze files (ingestion landing zone)  silver (staging tables)  gold (transforms and dim/fact kimball-style data marts), frontmatter contracts, and in-process DataFusion execution."
 ,omarluq/cc-relay,Blazing fast LLMs API Gateway written in Go 
-,overjt/csfmt,"Blazing-fast, zero-dependency pure-Rust C# 1-14 & Razor formatter, linter, metadata reader, and LSP server (drop-in replacement for dotnet format)"
-,radek203/KMLightSpigotFree,Minecraft blazing fast 1.8-26.3 limbo server
-,MrHacker26/next-lms,"Next LMS: A blazing-fast, user-friendly Learning Management System built with Next.js."
-,vanshgotit/FerrumLB,blazing fast load balancer written in rust
-,aleanon/Fulgurite,A blazingly fast cross platform GUI framework for native applications
-,Sal-sal-sal/blazingly_RAG,super fast rag that uses python api with rust under the engine
-,MeanderingProgrammer/advent-of-code,Advent of Code - All Years - Blazingly Fast
-,bytedance/sonic,A blazingly fast JSON serializing & deserializing library
-,react-native-update/react-native-update," Blazing fast hot updates (OTA) for React Native  Hermes-optimized diff patches, crash rollback, staged rollout. A CodePush alternative for iOS / Android / HarmonyOS."
-,helmuthdu/vielzeug,"Type-safe utilities, blazing-fast storage, flexible logging, and more  all in one monorepo."
-,alexandrelam/decision-browser,Blazing-fast browser automation for AI agents. Powered by agent-browser and lightweight decision models.
-,aws-neuron/aws-neuron-sdk,"Powering AWS purpose-built machine learning chips. Blazing fast and cost effective, natively integrated into PyTorch and TensorFlow and integrated with your favorite AWS services"
-,rp-libs/ulid-rs-py,"Blazing fast ULID implementation for Python, written in Rust."
-,deactivated0/aniworld-cli-rust,"Blazing-fast, native Rust terminal client for AniWorld anime streaming with mpv integration"
-,oxcorp-id/oxsweep,"Blazing-fast Rust TUI disk explorer, build artifact sweeper, and dev cache cleaner"
-,vicanso/zedis,"Zedis: A blazing-fast, native Redis GUI built with Rust and GPUI."
-,alkhizanah/ironflare,"Blazing fast fps game written in zig and raylib, Supported for linux/android/macos"
-,Aminsadr854/nexshell,"Blazing-fast native SSH, SFTP & RDP desktop client for macOS and Windows  built in 100% Rust with a Frosted Liquid Glass UI"
-,naclacframework/naclac-docs,"A modern, developer-first documentation engine and CLI for building beautiful, blazing-fast static sites"
-,Abhra00/nixmania,BLAZINGLY FAST NIX SETUP!!! SHUTTHEFUCKUP!!!
-,VirtoCommerce/vc-frontend,Virto Commerce Frontend - B2B SPA is a fresh look on the field of eCommerce solutions. This is a place where common B2B and B2C scenarios are combined with the most bleeding edge technologies to deliver blazing fast and fully functional solution. It implements common business use-cases needed for a vast majority of projects we build.
-,QuantaGenesis/FastAIGateway,A blazing-fast AI gateway
-,Youssef-Afella/font-zy,Blazing fast font rasterizer
-,firezone/firezone,Blazing-fast remote access
-,AdxStackDev/my-portfolio," A modern, responsive portfolio built with Astro, React, and Tailwind CSS. Features dark/light mode, smooth animations, glassmorphism, and blazing-fast performance."
-,ninpnin/days-since-blazingly-fast,
-,cameronkinsella/scryglass,"A lightweight, feature-rich, blazing-fast image viewer"
-,pg-cuvs/pg_cuvs, Blazing-fast GPU vector search for PostgreSQL powered by NVIDIA cuVS.
+,PARABOLAEngineering/PARABOLA,"The world's first free and open-source professional astrology software for all platforms. Written in Rust, with a blazing-fast Flutter frontend. Available now!"
+,loureq177/hal,"hal is a highly optimized, polished Arch Linux desktop shell built for blazing-fast navigation and thoughtful UX. Comes with a CLI and an MCP server."
+,fast-collections/fast-collections,Blazing-fast data structures written in Rust for Python.
 ,ArArgon/natemu,"natemu runs x86-64 OSes on Apple Silicon Macs, blazingly fast"
-,alphaprime-dev/alphastats,"Blazing-fast portfolio analytics powered by Polars, with a QuantStats-style API."
-,DonTranQuiL/Nova-Conversation,Blazing-fast OpenAI bridge for Home Assistant. Completely rewritten for the 2026.1+ architecture to provide near-instant responses and reliable smart home control via local or cloud LLMs.
-,yuuch/pg_yaap,Blazing-fast OLAP for vanilla PostgreSQL
-,Spearfire/feiye,"Lightweight PDF viewer written in Rust for Windows. Blazingly fast, rich features, and full functionality. No bloat and no trackers."
-,yii2-extensions/road-runner,Supercharge your Yii2 applications with RoadRunner blazing-fast HTTP server.
-,giran03/Octopolis,"A blazing-fast, keyboard-first file explorer for Windows, built with Rust, Tauri, and SolidJS."
-,Dharmit-Parmar/Thock-for-macOS-,"A blazing-fast, ultra-lightweight mechanical keyboard sound simulator built natively for macOS in Rust. Features zero-latency kernel hooks and mathematically generated DSP audio profiles."
-,CodeWebChat/CWC,Blazing fast coder
-,mcbridet/Blue,"A blazing-fast, feature-rich Apple Mac OS 8, 9 & Pippin runtime"
-,henrikekblad/rave,"All your email, chats, files and notes in one place, on your own server. Blazingly fast webmail with Gmail-like instant search and every account in one inbox, chat with WhatsApp, Signal, Slack and more via Matrix, calendar, contacts, task boards, files with office editors, notes, and MCP for AI agents. PWA and Android app. Docker or Proxmox."
-,aminDamon/PortaGo-Scanner," Blazing-fast, interactive TCP/UDP port scanner & network auditing tool built in Go. Features OS fingerprinting, risk classification, and SIEM-ready JSON/CSV exports."
-,0xS4N4TG/kinetograph,"A blazingly fast programmatic video engine, made for agents."
-,almalkydev/poolb-mail,"An open-source, native Windows email client built with Rust and Tauri. Features multi-account support, unified inbox, AI-powered workflows, local-first storage, blazing-fast search, and privacy-focused architecture."
-,ahoffner/pride-and-prejudice-rs,"A memory-safe, blazingly fast rewrite of Pride and Prejudice (1813) in idiomatic Rust"
-,uchouT/rmx,"A blazing fast, lightweight terminal session manager with groups."
-,PhaNtoM-GHosT-11101/adi-code,"Blazing-fast 12 MB native Rust desktop IDE for LeetCode  zero Electron, 8 themes, transparency, per-pane Ctrl+Scroll zoom, inline diagrams & integrated Python terminal."
-,kunibyaka/kvid,"Blazingly fast, anonymous REST API that exposes video content from multiple sources through one unified JSON format."
-,0xdea/singsing-rs,Blazing-fast IPv4/TCP port scanning library for Linux.
-,unmbt/moon-bump,"moon-bump is a blazing fast, highly aesthetic, and interactive version bumping tool built entirely in MoonBit."
-,Screamycat/OpenPlay,"A blazing-fast, offline-first open-source game library manager and launcher for PC & handhelds. Built with Tauri v2, Rust & React 19, featuring unified store integrations, RetroAchievements hunting, animated artwork, and zero bloat."
-,ShinjiKawamura255/flist-walker,"Blazing-fast file & folder search. Zero waiting. Smooth, responsive UI."
-,subtilicus/cyclops,"Blazing-fast, GPU-accelerated Rust image browser with a modern glass UI  built to displace FastStone"
-,paulovillarroel/corral-term,"Corral is an IDE that lives in your terminal, built with modern technology around the data science workflow: write, run, explore your data, plot. For SQL, R and Python, blazing fast with massive data, ready for professional work and ready to run with your agents."
+,BorisBrock/RAWPower,A blazingly fast RAW developer.
+,KarkiMilan/HS256-JWT-secret-brute-forcer,Blazing fast HS256 JWT secret brute-forcer  zero dependencies build on top of Node JS
+,RickyDane/rile,"Native Rust + GPUI, blazingly fast file explorer."
+,docdyhr/batless,"Minimal, blazing-fast syntax viewer for the terminal  never blocks, never pages, never hangs. Perfect for code, logs, and AI pipelines."
+,cristocola/textembly,A blazing fast plain text editor for Linux.
+,ThatTechedGuy/mind,Mind: my spin on Notion and Obsidian catering to my needs. Blazing fast on Rust + GPUI Kit
 ,N-near/wallpaper-hive-rs,A blazingly fast and transparent hexagonal wallpaper gallery for Linux. Rewritten in Rust using GTK3 and Cairo.
-,NextOSP/comail,Blazing fast email client with keyboard shortcuts
-,roxas458/RustSearch,"A lightweight, blazing-fast Windows file search utility written in Rust, powered by native NTFS indexing and real-time filesystem monitoring."
-,brunojppb/turbo-cache-server,Blazingly fast Turborepo remote cache server written in Rust as a Github Action with Docker support for Linux and MacOS
-,Jatinbhardwaj-093/agentctl,"Blazing-fast universal CLI & TUI wrapper to attach, orchestrate, and run any AI agent"
-,al8n/tokora,"Blazing fast parser combinators with parse-while-lexing architecture (zero-copy), deterministic LALR-style parsing, and no hidden backtracking."
-,wwerrss/vaultlens,"Blazing-fast, zero-dependency Rust MCP server and hybrid search CLI (Tantivy BM25 + semantic RRF) for Obsidian and Markdown vaults"
-,huangy7/lokii,"Blazingly fast, native macOS file search powered by Rust and AppKit  like Everything for Mac"
+,subtilicus/cyclops,"Blazing-fast, GPU-accelerated Rust image browser with a modern glass UI  built to displace FastStone"
+,Sqrilizz/SqrilizzLauncher,"Modern, blazing-fast Minecraft launcher, server manager, and ecosystem engineered in Rust."
+,loumalouomega/meshioplusplus," A high-performance C++ library for robust mesh input/output across numerous formats. This project serves as the ultimate ""Swiss Army knife"" for mesh manipulation workflows, providing blazing-fast and reliable data handling."
+,0xS4N4TG/kinetograph,"A blazingly fast programmatic video engine, made for agents."
+,zopencommunity/gituiport,"zopen port of gitui - blazing fast terminal-ui for git, with natively-built libgit2"
+,brano-san/Flit,Blazing-fast File Manager for power users. Built with Rust
+,4security/Select20,The todo app Select20 leverages language recognition to manage tasks more efficiently. The distraction-free and blazing fast app supports offline usage and compatibility to CalDav.
+,arrno/blazingly-fast,blazingly.fast app
 ,ryu982/superfind,"SuperFind  Lightweight blazing-fast Windows file & virtual drive search engine in pure C11 / Win32 (Google Drive, NAVER WORKS, SUBST, Dokan, WinFsp, CBFS, SMB)"
-,jyjeanne/crustly,"A blazingly fast, privacy first (work with local LLMs), memory-efficient terminal-based AI coding assistant written in Rust"
+,try-to-fly/bccusage,Blazing-fast local AI coding agent token & cost tracker written in pure Blood (158x960x faster than ccusage on 11GB SQLite logs)
+,aseaday/blood-safe,A toolkit for building blazing fast and secure software.
+,briar-systems/hedge,"A lightweight, blazing fast production web server."
+,oxcorp-id/oxsweep,"Blazing-fast Rust TUI disk explorer, build artifact sweeper, and dev cache cleaner"
+,vetis-server/vetis,"A blazingly fast, minimalist networking platform built for modern Rust networking solutions."
+,sujith-himself/CLIdecor,Blazing-fast (<5ms) config-driven Neofetch replacement in C++17 with live image & ASCII rendering
+,Evlos/flashlauncher,"A blazing-fast Alt+Space launcher for Windows executables, crafted with Rust and GPUI  multi-directory search, built-in calculator, and a native-feeling Settings window."
+,7r1ft/termifast,"A blazingly fast, zero-dependency replacement for Windows Command Prompt in Rust."
+,H0NEYP0T-466/ktechnologypro-creative360-test," Creative 360 Pro  A modern, high-performance digital marketing agency website built with React 19 & Vite 8.    Sleek dark-themed UI with gradient accents, scroll animations, glassmorphism, and fully responsive design.  Blazing   fast with Framer Motion animations, client-side routing, and optimized builds."
+,mcbridet/Blue,"A blazing-fast, feature-rich Apple Mac OS 8, 9 & Pippin runtime"
+,redixhq/redix,"Blazing-fast, Redis-compatible in-memory data server in Rust for mission-critical systems. Shard-per-core execution, bounded-uncertainty time, fencing-token leases, and strict durability."
+,paulovillarroel/corral-term,"Corral is an IDE that lives in your terminal, built with modern technology around the data science workflow: write, run, explore your data, plot. For SQL, R and Python, blazing fast with massive data, ready for professional work and ready to run with your agents."
+,VedangP57/gitty,"A blazing-fast, GitHub-Desktop-style git TUI for the terminal (Rust + Ratatui)"
+,HimanshuSardana/kite,A minimal and blazingly fast static site generator written in Go
+,rp-libs/ulid-rs-py,"Blazing fast ULID implementation for Python, written in Rust."
+,apache/fory,"A blazingly fast multi-language serialization framework for idiomatic domain objects, schema IDL, and cross-language data exchange."
+,monchin/tablers,A blazingly fast PDF table extraction library with python API powered by Rust
+,gslf/BlackDeck,Meshcore + Meshtastic + Offline Maps in a blazing fast firmware for T-Deck
+,octaviusp/FastPencil,"Free, open-source, blazingly fast, agentic-first design app for Mac. Many agents design at once in .fig files while you watch. OpenPencil fork, Rust and Metal."
+,ncradio-fm/sonic-api,Album cover API fetch service with local in-memory DB and suitable for CDN. Blazing fast.
+,jjoji9600-lang/cppep,"Blazing-fast, zero-bloat native C++20 / Direct2D Windows file explorer (~1.58 MB, MIT)"
+,avantiris/shotgun,Blazingly fast DAW and Video Editor for Wayland
+,kayl-codes/homeassistant-comexio,Custom integration to seamlessly connect Comexio IO-Servers to Home Assistant. Features blazing-fast local push updates and a smart Web-IO lifecycle management.
+,ejacobhayes/parsecio," A blazing-fast, self-updating dashboard for your GitHub stars  smartly categorized, beautifully designed, and fully static with zero dependencies."
+,Cyn30/Cyn30," Forged in code, fueled by curiosity. Welcome to my GitHub realm!  Blazingly fast systems & clean code. Burning through bugs every day.  Igniting ideas into reality. Personal GitHub Profile & Tech Showcase.   Burning through code & crafting thoughtful solutions."
+,fulgur-rs/fulgur,Blazing fast HTML to PDF engine built on blitz and krilla
+,bytedance/sonic,A blazingly fast JSON serializing & deserializing library
+,Praveensenpai/kotonoha, (kotonoha)  Blazing-fast CLI Japanese i+1 sentence miner & card generator for passive immersion
+,edo-zhou/awesome-gpui,"A curated, community-driven awesome list of learning resources, crates, examples and tools for building blazingly-fast desktop apps with GPUI in Rust."
+,tilaven/diff-coverage,"Diff-cover, supercharged in Rust . Get instant, actionable coverage insights at  blazing speed  with a  tiny memory footprint . Built for modern CI and massive repos, it turns slow coverage checks into fast, reliable feedback you can trust."
+,RemusZapodeanu/Vitals,"HWMonitor kept nagging me to update, so I made my own: a blazing-fast, lightweight hardware monitor for temperatures, fans, voltages, load and CSV logging in a translucent window. Native C++, ~542 KB. Part of RemeyTools, made by Remey"
+,willmove/markion,A blazing-fast native Markdown editor built with Rust and GPUI.
+,mblode/react-vello,Blazing fast React renderer powered by Vello
+,elcoosp/grider,"Automatically detect and slice implicit grids, comic panels, and sprite sheets from images in blazing-fast Rust. The ultimate tool for manga readers, webcomic archivers, and game asset pipelines. "
+,roxas458/RustSearch,"A lightweight, blazing-fast Windows file search utility written in Rust, powered by native NTFS indexing and real-time filesystem monitoring."
+,Vaishnav-Sabari-Girish/ComChan,A Blazingly Fast Minimal Serial Monitor with serial plottter TUI and more
+,tuboshu2020/blazingly-fast-sleep,We rewrote sleep in Rust. Now 60 threads can sleep for a minute in one second. /  Rust  sleep60 
+,TXZI99/devsweep,Blazing-fast interactive TUI & CLI disk cleaner for developer build artifacts.
+,jac18281828/checksmix,Blazing Fast MMIX Emulator
+,dakimura/guff,A blazing-fast golangci-lint compatible Go linter
+,Danialsamadi/v2go,"v2go is a blazingly fast Go V2Ray config aggregator that processes 20,000+ configurations in 11 seconds (99.7% faster than Python), automatically removing duplicates and generating fresh subscription files every 6 hours."
+,WyattAu/aileron,"A blazingly fast, keyboard-driven web environment for developers. Native tiling. Lua-configurable. Zero-extension ad-blocking. And an integrated AI MCP server so your LLMs can finally see the web. Built in Rust, powered by Servo."
+,JRH89/lancet,"Blazing-fast incremental mutation testing, interactive TUI explorer, and MCP server for Blood  written in pure Blood."
+,al8n/smear,"Blazing fast, fully spec-compliant, reusable parser combinators for standard GraphQL and GraphQL-like DSLs."
+,ShinjiKawamura255/flist-walker,"Blazing-fast file & folder search. Zero waiting. Smooth, responsive UI."
+,kozistr/hashcodecs-rs,A blazing fast hash & codecs implementations in pure Rust
+,mendess/lemons,A blazingly fast lemonbar wrapper written in rust
+,tmux-contrib/tmux-fzf,"Blazing-fast project and session switching for tmux, powered by fzf"
+,EVWorth/sqlpilot,"A blazing-fast, AI-powered MySQL GUI  built with Rust & React. Think MySQL Workbench, but actually good."
+,mtucciarone/EdenExplorer," Blazing-fast, fully open-source Windows 11 file explorer built in Rust. A modern, lightweight, high-performance replacement for File Explorer."
+,teimurjan/blazediff," Blazing-fast image diffing for JS, Rust and Python"
+,VelosInfer/velos-engine,"A blazingly fast, Rust-native LLM inference server "
+,yuuch/pg_yaap,Blazing-fast OLAP for vanilla PostgreSQL
